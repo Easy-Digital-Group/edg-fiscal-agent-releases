@@ -1,3 +1,7 @@
+---
+title: EDG update channel
+---
+
 # Aggiornamenti EDG
 
 Questo indirizzo distribuisce gli aggiornamenti firmati dei prodotti di Easy Digital Group.
