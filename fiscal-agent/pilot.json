@@ -1,16 +1,16 @@
 {
-  "version": "5.1.5",
+  "version": "5.1.6",
   "minimumVersion": "5.1.0",
   "epoch": 1,
-  "sequence": 7,
+  "sequence": 8,
   "channel": "pilot",
-  "expires": "2027-03-16T17:10:33Z",
+  "expires": "2027-03-17T11:30:00Z",
   "files": [
     {
-      "name": "edg-fiscal-agent-setup-5.1.5.exe",
-      "url": "https://github.com/Easy-Digital-Group/edg-fiscal-agent-releases/releases/download/v5.1.5/edg-fiscal-agent-setup-5.1.5.exe",
-      "size": 3345376,
-      "sha256": "770028da0a77ec117e24904722b2ae7d677e70bce6de3e34c1d2e4bca0119d3b"
+      "name": "edg-fiscal-agent-setup-5.1.6.exe",
+      "url": "https://github.com/Easy-Digital-Group/edg-fiscal-agent-releases/releases/download/v5.1.6/edg-fiscal-agent-setup-5.1.6.exe",
+      "size": 3347289,
+      "sha256": "80623b40bed474748a36cee7953304a9732525a0a3393af4897e165648033ff1"
     }
   ]
 }
